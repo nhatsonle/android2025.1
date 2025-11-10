@@ -1,3 +1,4 @@
 <resources>
     <string name="app_name">calculator1.1</string>
+    <string name="no_match_message">No number that satisfies</string>
 </resources>
